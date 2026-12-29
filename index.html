@@ -1,75 +1,1355 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dharani S, .NET Developer</title>
-<meta name="claude:search" content="A one-page developer portfolio for Dharani S, a .NET developer. It shows experience, the Uno Books accounting app, technical skills and education in a ledger-inspired layout.">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fbf8fc;--ink:#251530;--soft:#5e4d69;--rule:#e0d3e6;--accent:#7a2674;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#180f1f;--ink:#f1e8f5;--soft:#bcaac7;--rule:#3d2b49;--accent:#f0b74a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#180f1f;--ink:#f1e8f5;--soft:#bcaac7;--rule:#3d2b49;--accent:#f0b74a;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Libre Franklin",system-ui,sans-serif}
-main{max-width:52rem;margin:auto;padding:2rem 1.25rem 3rem}
-nav{display:flex;flex-wrap:wrap;gap:1.25rem}
-a{color:var(--accent);font-weight:600}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-header{margin-top:1.5rem;padding:3.5rem 1.75rem 2.5rem;border-radius:14px;border-bottom:8px solid #f0b74a;background:linear-gradient(135deg,#3b1248,#8a2a6b);color:#fff}
-h1{font-size:clamp(3rem,13vw,6rem);line-height:1;margin:0 0 1rem;font-weight:800;letter-spacing:-.03em}
-header p{margin:0;font-size:1.2rem;max-width:34rem;color:#fbe9c6}
-section{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:2.25rem 0;border-bottom:1px solid var(--rule)}
-h2{margin:0;font-size:1.1rem;color:var(--accent)}
-h3{margin:0 0 .4rem;font-size:1.35rem;line-height:1.3}
-p{margin:0 0 .5rem}
-dl{margin:0}
-dl div{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--rule)}
-dl div:first-child{padding-top:0}
-dt{font-weight:600}
-dd{margin:0;color:var(--soft);text-align:right}
-@media (max-width:36rem){section{grid-template-columns:1fr}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dharani S | .NET Developer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =================================
+           COLOUR THEME
+        ================================= */
+
+        :root {
+            --bg: #F5F8FC;
+            --white: #FFFFFF;
+            --ink: #14243A;
+            --soft: #63748A;
+            --rule: #DCE6F0;
+            --accent: #2685C5;
+            --sky: #48BFE3;
+            --navy: #14243A;
+            --blue: #245B85;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =================================
+           NAVIGATION
+        ================================= */
+
+        nav {
+            background: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--rule);
+        }
+
+        .nav-content {
+            max-width: 1100px;
+            margin: auto;
+            padding: 18px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+            .logo span {
+                color: var(--sky);
+            }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+            .nav-links a {
+                font-size: 13px;
+                font-weight: 600;
+                color: var(--ink);
+                transition: 0.3s;
+            }
+
+                .nav-links a:hover {
+                    color: var(--accent);
+                }
+
+        /* =================================
+           MAIN CONTAINER
+        ================================= */
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        /* =================================
+           HERO SECTION
+        ================================= */
+
+        .hero {
+            background: linear-gradient( 135deg, #14243A, #245B85 );
+            color: var(--white);
+            padding: 75px 55px;
+            border-radius: 18px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 7px solid var(--sky);
+            box-shadow: 0 15px 35px rgba(20,36,58,0.12);
+        }
+
+            .hero::after {
+                content: "";
+                position: absolute;
+                width: 240px;
+                height: 240px;
+                border: 1px solid rgba(255,255,255,0.15);
+                border-radius: 50%;
+                right: -65px;
+                top: -75px;
+            }
+
+        .tagline {
+            color: var(--sky);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 8vw, 72px);
+            font-weight: 800;
+            letter-spacing: -3px;
+            line-height: 1.15;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            color: #E1ECF5;
+            font-size: 16px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 23px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--sky);
+            color: var(--navy);
+        }
+
+            .btn-primary:hover {
+                background: #8DDBF1;
+                transform: translateY(-3px);
+            }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+            .btn-outline:hover {
+                background: white;
+                color: var(--navy);
+            }
+
+        /* =================================
+           COMMON SECTION
+        ================================= */
+
+        .section {
+            padding: 55px 10px;
+            border-bottom: 1px solid var(--rule);
+            scroll-margin-top: 85px;
+        }
+
+        .section-heading {
+            margin-bottom: 25px;
+        }
+
+        .section-number {
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: 29px;
+            margin-top: 5px;
+        }
+
+        .section-heading p {
+            color: var(--soft);
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        h3 {
+            color: var(--navy);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .section p {
+            color: var(--soft);
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        /* =================================
+           PROFESSIONAL SUMMARY
+        ================================= */
+
+        .summary-card {
+            background: var(--white);
+            border: 1px solid var(--rule);
+            border-left: 5px solid var(--accent);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+            .summary-card p {
+                font-size: 14px;
+                line-height: 1.9;
+                margin-bottom: 15px;
+            }
+
+                .summary-card p:last-child {
+                    margin-bottom: 0;
+                }
+
+        /* =================================
+           WORK EXPERIENCE
+        ================================= */
+
+        .experience-card {
+            background: var(--white);
+            border: 1px solid var(--rule);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .company-name {
+            font-size: 23px;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .job-title {
+            color: var(--accent);
+            font-size: 15px;
+            font-weight: 700;
+            margin-top: 5px;
+        }
+
+        .job-date {
+            color: var(--soft);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .experience-group {
+            margin-top: 25px;
+        }
+
+            .experience-group h4 {
+                color: var(--navy);
+                font-size: 16px;
+                margin-bottom: 10px;
+                padding-left: 12px;
+                border-left: 3px solid var(--sky);
+            }
+
+            .experience-group ul {
+                padding-left: 25px;
+            }
+
+            .experience-group li {
+                color: var(--soft);
+                font-size: 14px;
+                margin-bottom: 9px;
+                line-height: 1.7;
+            }
+
+        /* =================================
+           PROJECT DETAILS
+        ================================= */
+
+        .project-card {
+            background: var(--white);
+            border: 1px solid var(--rule);
+            border-left: 5px solid var(--accent);
+            border-radius: 12px;
+            padding: 30px;
+        }
+
+        .project-label {
+            display: inline-block;
+            background: #E4F5FB;
+            color: #245B85;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 6px 12px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .project-description {
+            line-height: 1.9;
+        }
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 22px 0;
+        }
+
+        .meta-box {
+            background: var(--bg);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+            .meta-box strong {
+                display: block;
+                color: var(--navy);
+                font-size: 13px;
+            }
+
+            .meta-box span {
+                color: var(--soft);
+                font-size: 13px;
+            }
+
+        /* =================================
+           APPLICATION MODULES
+        ================================= */
+
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+            margin-top: 18px;
+        }
+
+        .module-box {
+            background: var(--bg);
+            border: 1px solid var(--rule);
+            border-left: 3px solid var(--sky);
+            padding: 17px 12px;
+            border-radius: 8px;
+            color: var(--navy);
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+            .module-box span {
+                display: block;
+                color: var(--soft);
+                font-size: 11px;
+                font-weight: 400;
+                margin-top: 4px;
+            }
+
+        /* =================================
+           TECHNOLOGY STACK
+        ================================= */
+
+        .technology-flow {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .flow-box {
+            background: var(--navy);
+            color: white;
+            padding: 18px 10px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+            .flow-box strong {
+                display: block;
+                color: var(--sky);
+                font-size: 15px;
+            }
+
+            .flow-box span {
+                color: #E1ECF5;
+                font-size: 11px;
+            }
+
+        /* =================================
+           GST INTEGRATION
+        ================================= */
+
+        .gst-card {
+            background: #F0F8FC;
+            border: 1px solid var(--rule);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 22px;
+        }
+
+            .gst-card h4 {
+                color: var(--navy);
+                margin-bottom: 8px;
+            }
+
+            .gst-card p {
+                margin-bottom: 0;
+            }
+
+        /* =================================
+           TECHNICAL SKILLS
+        ================================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .skill-card {
+            background: var(--white);
+            border: 1px solid var(--rule);
+            padding: 23px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+            .skill-card:hover {
+                transform: translateY(-4px);
+                border-color: var(--sky);
+                box-shadow: 0 10px 25px rgba(20,36,58,0.07);
+            }
+
+            .skill-card h3 {
+                font-size: 18px;
+                margin-bottom: 12px;
+            }
+
+            .skill-card p {
+                font-size: 13px;
+                margin-bottom: 0;
+            }
+
+        .skill-category {
+            color: var(--accent);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        /* =================================
+           EDUCATION AND COURSE
+        ================================= */
+
+        .detail-card {
+            background: var(--white);
+            border: 1px solid var(--rule);
+            border-left: 4px solid var(--sky);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 18px;
+        }
+
+            .detail-card h3 {
+                margin-bottom: 8px;
+            }
+
+            .detail-card p {
+                margin-bottom: 5px;
+            }
+
+        /* =================================
+           FOOTER
+        ================================= */
+
+        footer {
+            background: var(--navy);
+            color: #E1ECF5;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 35px;
+        }
+
+            footer p {
+                font-size: 13px;
+                margin: 0;
+            }
+
+        /* =================================
+           RESPONSIVE DESIGN
+        ================================= */
+
+        @media (max-width: 750px) {
+
+            .nav-content {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .container {
+                padding: 18px;
+            }
+
+            .hero {
+                padding: 50px 25px;
+            }
+
+                .hero h1 {
+                    letter-spacing: -2px;
+                }
+
+            .modules-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .technology-flow {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-meta {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 40px 5px;
+            }
+        }
+
+        @media (max-width: 420px) {
+
+            .nav-links {
+                gap: 10px;
+            }
+
+                .nav-links a {
+                    font-size: 12px;
+                }
+
+            .modules-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-<main>
-<nav aria-label="Sections"><a href="#about">About</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
-<header>
-<h1>Dharani S</h1>
-<p>.NET developer with about 2.5 years of experience, currently working at Novac Technology Solutions. I build web applications using C#, ASP.NET and SQL Server.</p>
-</header>
-<section id="about">
-<h2>About</h2>
-<div><p>I build web applications with C#, ASP.NET, ADO.NET and SQL Server. I currently work at Novac Technology Solutions. My work includes Uno Books, software for managing accounts and finances.</p><p>My development work covers the web layer in ASP.NET, the application logic in C#, and the data behind it in SQL Server, connected through ADO.NET.</p></div>
-</section>
-<section id="project">
-<h2>Project</h2>
-<div><h3>Uno Books</h3>
-<p>A web-based accounting and financial management application.</p>
-<p>It is used through a web browser and focuses on accounting and financial management, where accurate and consistent data matters.</p><p>ASP.NET provides the web application, C# handles the logic, ADO.NET connects to the database and SQL Server stores the data.</p></div>
-</section>
-<section id="skills">
-<h2>Skills</h2>
-<dl>
-<div><dt>Language</dt><dd>C#, for application and business logic</dd></div>
-<div><dt>Web framework</dt><dd>ASP.NET, for web pages and requests</dd></div>
-<div><dt>Data access</dt><dd>ADO.NET, for reading and writing records</dd></div>
-<div><dt>Database</dt><dd>SQL Server, for storing and querying data</dd></div>
-</dl>
-</section>
-<section id="education">
-<h2>Education</h2>
-<div><h3>B.E. in Computer Science and Engineering</h3>
-<p>Mohamed Sathak Engineering College, 2019–2023</p><p>Course completed in 2023, a four-year undergraduate program in computer science and engineering.</p></div>
-</section>
-<section id="course">
-    <h2>Course</h2>
-    <div>
-        <h3>Java Full Stack</h3>
-        <p>Java Full Stack Development – QSpiders</p>
-    </div>
-</section>
-</main>
+
+    <!-- =================================
+         NAVIGATION
+    ================================= -->
+
+    <nav>
+        <div class="nav-content">
+
+            <div class="logo">
+                Dharani<span> Sivakumar</span>
+            </div>
+
+            <div class="nav-links">
+                <a href="#summary">Summary</a>
+                <a href="#experience">Experience</a>
+                <a href="#project">Project</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#course">Course</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- =================================
+             HERO SECTION
+        ================================= -->
+
+        <header class="hero">
+
+            <div class="tagline">
+                .NET Developer
+            </div>
+
+            <h1>Dharani S</h1>
+
+            <p>
+                .NET Developer with around 2.5 years of experience
+                in developing and maintaining web applications
+                using C#, ASP.NET and SQL Server.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#experience" class="btn btn-primary">
+                    View Work Experience
+                </a>
+
+                <a href="#project" class="btn btn-outline">
+                    View Project Experience
+                </a>
+
+                <!-- DOWNLOAD RESUME BUTTON ADDED -->
+                <a href="Dharani_S_Resume.pdf"
+                   download="Dharani_S_Resume.pdf"
+                   class="btn btn-outline">
+                    &#8681; Download Resume
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- =================================
+             PROFESSIONAL SUMMARY
+        ================================= -->
+
+        <section class="section" id="summary">
+
+            <div class="section-heading">
+                <span class="section-number">01 / PROFILE</span>
+                <h2>Professional Summary</h2>
+                <p>My professional background and technical experience.</p>
+            </div>
+
+            <div class="summary-card">
+
+                <p>
+                    .NET Developer with around 2.5 years of hands-on
+                    experience designing, developing, and maintaining
+                    web applications using C#, .NET Framework,
+                    ASP.NET, ASP.NET Core, and Microsoft SQL Server.
+                    Experienced in working on accounting and financial
+                    management applications, including Uno Books,
+                    with modules such as General Accounting, Rental,
+                    Invoice and Billing, Incentive, Recurring, and Expense.
+                </p>
+
+                <p>
+                    Skilled in Object-Oriented Programming (OOP),
+                    SOLID principles, database management, SQL queries,
+                    stored procedures, and application development.
+                    Experienced in database connectivity, data retrieval,
+                    data manipulation, and debugging. Familiar with
+                    Agile/Scrum methodologies, Jenkins for CI/CD,
+                    Jira for project and task tracking, and AI-assisted
+                    development tools to improve productivity and
+                    development efficiency. Able to adapt quickly to
+                    new technologies, understand business requirements,
+                    and contribute to building reliable and maintainable
+                    enterprise applications.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             WORK EXPERIENCE
+        ================================= -->
+
+        <section class="section" id="experience">
+
+            <div class="section-heading">
+                <span class="section-number">02 / CAREER</span>
+                <h2>Work Experience</h2>
+                <p>My professional experience and responsibilities.</p>
+            </div>
+
+            <div class="experience-card">
+
+                <div class="company-name">
+                    NOVAC TECHNOLOGY SOLUTIONS
+                </div>
+
+                <div class="job-title">
+                    Senior Software Engineer
+                </div>
+
+                <div class="job-date">
+                    May 2024 – Present
+                </div>
+
+                <!-- Application Development -->
+
+                <div class="experience-group">
+
+                    <h4>Application Development & Maintenance</h4>
+
+                    <ul>
+                        <li>
+                            Developed and maintained web application
+                            components using C#, ASP.NET, and .NET Framework.
+                        </li>
+
+                        <li>
+                            Worked on Uno Books, an accounting and
+                            financial management application.
+                        </li>
+
+                        <li>
+                            Worked with application modules including
+                            General Accounting (GA), Rental, Invoice and
+                            Billing, Incentive, Recurring, and Expense.
+                        </li>
+
+                        <li>
+                            Implemented application logic based on
+                            business requirements and application functionality.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <!-- GST Integration -->
+
+                <div class="experience-group">
+
+                    <h4>GST Portal Integration</h4>
+
+                    <ul>
+                        <li>
+                            Worked on GST Portal integration within
+                            the accounting application.
+                        </li>
+
+                        <li>
+                            Supported GST-related operations and
+                            integration functionality between the
+                            application and the GST Portal.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <!-- Database -->
+
+                <div class="experience-group">
+
+                    <h4>Database Development & Management</h4>
+
+                    <ul>
+                        <li>
+                            Worked with Microsoft SQL Server to
+                            manage and retrieve application data.
+                        </li>
+
+                        <li>
+                            Developed and modified SQL queries
+                            and stored procedures to support
+                            application requirements.
+                        </li>
+
+                        <li>
+                            Used ADO.NET for database connectivity
+                            and performing insert, update, delete,
+                            and retrieve operations.
+                        </li>
+
+                        <li>
+                            Worked with database tables and
+                            relationships to support application functionality.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <!-- Reporting -->
+
+                <div class="experience-group">
+
+                    <h4>Reporting & Application Support</h4>
+
+                    <ul>
+                        <li>
+                            Worked on application reports using RDLC.
+                        </li>
+
+                        <li>
+                            Performed debugging and bug fixing to
+                            identify and resolve application issues.
+                        </li>
+
+                        <li>
+                            Maintained existing application functionality
+                            and supported enhancements based on requirements.
+                        </li>
+                    </ul>
+
+                </div>
+
+                <!-- Development Practices -->
+
+                <div class="experience-group">
+
+                    <h4>Development Practices & Tools</h4>
+
+                    <ul>
+                        <li>
+                            Followed Agile/Scrum development practices
+                            and participated in project-related activities.
+                        </li>
+
+                        <li>
+                            Used Jira for task tracking and project management.
+                        </li>
+
+                        <li>
+                            Worked with Jenkins for build and deployment processes.
+                        </li>
+
+                        <li>
+                            Utilized AI-assisted development tools to improve
+                            coding productivity and development efficiency.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             PROJECT DETAILS
+        ================================= -->
+
+        <section class="section" id="project">
+
+            <div class="section-heading">
+
+                <span class="section-number">03 / PROFESSIONAL PROJECT</span>
+
+                <h2>Project Experience</h2>
+
+                <p>
+                    Details of the company project I have worked on.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <span class="project-label">
+                    COMPANY PROJECT
+                </span>
+
+                <h3>Uno Books</h3>
+
+                <p class="project-description">
+                    Uno Books is a web-based accounting and financial
+                    management application designed to manage business
+                    accounting activities, financial transactions,
+                    billing operations, rental activities, expenses,
+                    and recurring transactions.
+                </p>
+
+                <p class="project-description">
+                    The application includes multiple modules to support
+                    different business operations and provides GST Portal
+                    integration for GST-related activities.
+                </p>
+
+                <!-- Project Information -->
+
+                <div class="project-meta">
+
+                    <div class="meta-box">
+                        <strong>Project Type</strong>
+                        <span>Company Project</span>
+                    </div>
+
+                    <div class="meta-box">
+                        <strong>Project Domain</strong>
+                        <span>Accounting and Finance</span>
+                    </div>
+
+                </div>
+
+                <!-- Application Modules -->
+
+                <h3 style="margin-top:25px;">
+                    Application Modules
+                </h3>
+
+                <div class="modules-grid">
+
+                    <div class="module-box">
+                        General Accounting (GA)
+                        <span>Accounting activities and financial transactions</span>
+                    </div>
+
+                    <div class="module-box">
+                        Rental Management
+                        <span>Rental-related transactions and records</span>
+                    </div>
+
+                    <div class="module-box">
+                        Invoice and Billing
+                        <span>Invoice creation and billing operations</span>
+                    </div>
+
+                    <div class="module-box">
+                        Incentive Management
+                        <span>Incentive-related information and transactions</span>
+                    </div>
+
+                    <div class="module-box">
+                        Recurring Management
+                        <span>Repeated financial transactions</span>
+                    </div>
+
+                    <div class="module-box">
+                        Expense Management
+                        <span>Business expense records and management</span>
+                    </div>
+
+                </div>
+
+                <!-- GST Integration -->
+
+                <div class="gst-card">
+
+                    <h4>GST Portal Integration</h4>
+
+                    <p>
+                        The application includes GST Portal integration
+                        to support GST-related operations and data exchange
+                        between the accounting application and the portal.
+                    </p>
+
+                </div>
+
+                <!-- Technology Stack -->
+
+                <h3 style="margin-top:30px;">
+                    Technology Stack
+                </h3>
+
+                <div class="technology-flow">
+
+                    <div class="flow-box">
+                        <strong>C#</strong>
+                        <span>Application Logic</span>
+                    </div>
+
+                    <div class="flow-box">
+                        <strong>ASP.NET</strong>
+                        <span>Web Framework</span>
+                    </div>
+
+                    <div class="flow-box">
+                        <strong>ADO.NET</strong>
+                        <span>Data Access</span>
+                    </div>
+
+                    <div class="flow-box">
+                        <strong>SQL Server</strong>
+                        <span>Database</span>
+                    </div>
+
+                </div>
+
+                <!-- Roles and Responsibilities -->
+
+                <h3 style="margin-top:30px;">
+                    Roles and Responsibilities
+                </h3>
+
+                <ul style="padding-left:22px;">
+
+                    <li>
+                        <p>
+                            Worked on developing and maintaining
+                            application functionality using C# and ASP.NET.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Worked on different accounting application
+                            modules based on business requirements.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Implemented application logic and handled
+                            database operations using ADO.NET.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Created and modified SQL queries and
+                            stored procedures in SQL Server.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Worked on GST Portal integration functionality.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Worked on RDLC reports and reporting-related
+                            requirements.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Performed debugging, issue fixing,
+                            and application maintenance.
+                        </p>
+                    </li>
+
+                    <li>
+                        <p>
+                            Collaborated with team members following
+                            Agile/Scrum development practices.
+                        </p>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             TECHNICAL SKILLS
+        ================================= -->
+
+        <section class="section" id="skills">
+
+            <div class="section-heading">
+
+                <span class="section-number">04 / EXPERTISE</span>
+
+                <h2>Technical Skills</h2>
+
+                <p>
+                    Technologies, tools, and development concepts.
+                </p>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Programming Language
+                    </div>
+
+                    <h3>C#</h3>
+
+                    <p>
+                        C#, for application and business logic.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Frameworks
+                    </div>
+
+                    <h3>.NET Framework & ASP.NET</h3>
+
+                    <p>
+                        .NET Framework, ASP.NET and ASP.NET Core,
+                        for developing web applications.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Data Access
+                    </div>
+
+                    <h3>ADO.NET</h3>
+
+                    <p>
+                        ADO.NET, for database connectivity,
+                        reading and writing records.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Database
+                    </div>
+
+                    <h3>Microsoft SQL Server</h3>
+
+                    <p>
+                        SQL Server, for storing, managing
+                        and querying application data.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Reporting
+                    </div>
+
+                    <h3>RDLC Reports</h3>
+
+                    <p>
+                        RDLC, for designing and generating
+                        application reports.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Development Concepts
+                    </div>
+
+                    <h3>OOP & Programming Concepts</h3>
+
+                    <p>
+                        Object-Oriented Programming, Collections,
+                        LINQ, Exception Handling and SOLID principles.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Database Concepts
+                    </div>
+
+                    <h3>SQL Programming</h3>
+
+                    <p>
+                        SQL queries, Joins, Stored Procedures,
+                        Subqueries and CRUD operations.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Development Tools
+                    </div>
+
+                    <h3>Visual Studio & SSMS</h3>
+
+                    <p>
+                        Visual Studio for application development
+                        and SQL Server Management Studio for
+                        database management.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        Project Management
+                    </div>
+
+                    <h3>Jira & Agile/Scrum</h3>
+
+                    <p>
+                        Jira for task tracking and project management,
+                        following Agile/Scrum development practices.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        CI/CD
+                    </div>
+
+                    <h3>Jenkins</h3>
+
+                    <p>
+                        Jenkins, for supporting build and
+                        deployment processes.
+                    </p>
+
+                </div>
+
+                <div class="skill-card">
+
+                    <div class="skill-category">
+                        AI-Assisted Development
+                    </div>
+
+                    <h3>AI Development Tools</h3>
+
+                    <p>
+                        GitHub Copilot, Amazon Q and other AI tools
+                        to assist with coding and improve productivity.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             EDUCATION
+        ================================= -->
+
+        <section class="section" id="education">
+
+            <div class="section-heading">
+
+                <span class="section-number">05 / ACADEMICS</span>
+
+                <h2>Education</h2>
+
+                <p>My educational qualification.</p>
+
+            </div>
+
+            <div class="detail-card">
+
+                <h3>
+                    B.E. in Computer Science and Engineering
+                </h3>
+
+                <p>
+                    Mohamed Sathak Engineering College
+                </p>
+
+                <p>
+                    2019 – 2023
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             COURSE
+        ================================= -->
+
+        <section class="section" id="course">
+
+            <div class="section-heading">
+
+                <span class="section-number">06 / ADDITIONAL LEARNING</span>
+
+                <h2>Professional Course</h2>
+
+                <p>Additional technical training.</p>
+
+            </div>
+
+            <div class="detail-card">
+
+                <h3>
+                    Java Full Stack Development
+                </h3>
+
+                <p>
+                    QSpiders
+                </p>
+
+                <p>
+                    Completed Java Full Stack Development training
+                    to strengthen programming and web development
+                    fundamentals.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Dharani S | .NET Developer
+        </p>
+
+    </footer>
+
 </body>
 </html>
